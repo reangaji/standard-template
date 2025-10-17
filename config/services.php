@@ -35,4 +35,10 @@ return [
         ],
     ],
 
+    'encryption' => [
+        'mode' => env('ENCRYPTION_MODE', 'local'),      // local | remote
+        'endpoint' => env('ENCRYPTION_ENDPOINT', ''),   // https://kms.example.com
+        'token' => env('ENCRYPTION_TOKEN', null),
+    ],
+
 ];
